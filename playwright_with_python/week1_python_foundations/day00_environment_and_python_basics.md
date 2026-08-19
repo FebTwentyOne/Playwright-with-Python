@@ -1,7 +1,5 @@
 <h1 align="center">Day 0 — Environment Setup & Python Basics</h1>
 
-<h3 align="center">Week 1 · Python Foundations for Automation</h3>
-
 ---
 
 <h2>1. Concept</h2>
